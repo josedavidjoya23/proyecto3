@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #00bcd4; /* Cian vivo */
+    color: #fff;
+}
+
+header {
+    background-color: #8bc34a; /* Verde lima */
+    padding: 1rem;
+    text-align: center;
+}
+
+#logo-placeholder {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+main {
+    padding: 2rem;
+    text-align: center;
+}
+
+#search-input {
+    padding: 0.5rem;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 1rem;
+}
+
+#search-btn {
+    background-color: #ffeb3b; /* Amarillo vivo */
+    color: #000;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#results {
+    margin-top: 2rem;
+    background-color: #f44336; /* Rojo brillante */
+    padding: 1rem;
+    border-radius: 10px;
+    min-height: 100px;
+}
